@@ -714,3 +714,9 @@ For current pricing: [Anthropic Pricing](https://www.anthropic.com/pricing)
 - [`bedrock.md`](./bedrock.md) - Amazon Bedrock migration plan
 - [`client/README.md`](./client/README.md) - Client-specific documentation
 - [`server/README.md`](./server/README.md) - Server-specific documentation
+
+## Write-ups
+
+I wrote about this on my blog:
+
+- [From Clicking Yes to Letting Claude Run Wild (Safely)](https://blog.herlein.com/post/claude-code/)
